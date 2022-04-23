@@ -1,1 +1,0 @@
-https://github.com/ruizgre/bingo.wiki.git
