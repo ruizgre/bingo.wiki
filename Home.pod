@@ -1,1 +1,1 @@
-<bingo|ssh://juego@juego.gidescovirtual.com:2200/home/juego/repositories/bingo>
+https://github.com/ruizgre/bingo.wiki.git
