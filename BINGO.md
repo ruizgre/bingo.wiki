@@ -1,1 +1,1 @@
-https://github.com/ruizgre/bingo.wiki.git
+``````````https://github.com/ruizgre/bingo.wiki.git
