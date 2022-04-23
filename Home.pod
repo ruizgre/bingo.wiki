@@ -1,0 +1,2 @@
+Welcome to the bingo wiki!
+https://github.com/ruizgre/bingo.wiki.git
